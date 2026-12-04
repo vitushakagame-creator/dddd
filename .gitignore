@@ -1,0 +1,5 @@
+/.data/
+/dist/
+/outputs/
+/.openai/*.local.json
+*.tgz
